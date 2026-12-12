@@ -1,3 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="36" viewBox="0 0 840 36" role="img" aria-label="Contact">
-  <text x="28" y="23" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="10" letter-spacing="2">CONTACT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" role="img" aria-label="Contact">
+  <circle cx="30" cy="22" r="3" fill="#a9c5ff"/>
+  <text x="42" y="26" fill="#b6c4df" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2">CONTACT</text>
+  <path d="M124 22 H812" stroke="#d7e2ff" stroke-opacity=".14" stroke-linecap="round"/>
 </svg>
