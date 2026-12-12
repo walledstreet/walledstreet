@@ -5,14 +5,14 @@
       <feGaussianBlur stdDeviation="22"/>
     </filter>
     <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
-      <stop offset=".48" stop-color="#e5e7eb" stop-opacity=".08"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".045"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".48" stop-color="#e5e7eb" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".07"/>
     </linearGradient>
     <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity=".24"/>
-      <stop offset=".4" stop-color="#fff" stop-opacity=".035"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".4" stop-color="#fff" stop-opacity=".055"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
@@ -23,10 +23,10 @@
   </defs>
   <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#fff" opacity=".2"/>
-    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#dfe2e6" opacity=".1"/>
+    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#fff" opacity=".27"/>
+    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#dfe2e6" opacity=".14"/>
   </g>
-  <rect x="1" y="1" width="418" height="238" rx="24" fill="url(#frost)" stroke="#fff" stroke-opacity=".42"/>
+  <rect x="1" y="1" width="418" height="238" rx="24" fill="url(#frost)" stroke="#fff" stroke-opacity=".58"/>
   <rect x="3" y="3" width="414" height="234" rx="22" fill="url(#reflection)"/>
   <rect x="4" y="4" width="412" height="232" rx="21" fill="none" stroke="#fff" stroke-opacity=".16"/>
   <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".72" stroke-linecap="round"/>
