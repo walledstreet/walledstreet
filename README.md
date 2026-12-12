@@ -7,34 +7,25 @@
 
 </div>
 
-<br>
-
-## about
+### about
 
 I'm walledstreet, a Roblox developer working across scripting, systems and production. I handle both the technical development and project management involved in taking games from concept to release.
 
 <br>
 
-## what I do
-
-**Development**
+### development
 
 - Roblox development and Luau scripting
 - Gameplay systems, mechanics and UI
-
-**Production**
-
 - Project planning and scheduling
 - Team coordination and management
 
 <br>
 
-## contact
+### find me
 
-Open to collaborations, freelance work and development opportunities.
+<a href="https://github.com/walledstreet"><img src="https://cdn.simpleicons.org/github/888888" width="16" alt="GitHub"></a> &nbsp; [GitHub](https://github.com/walledstreet) · `walledstreet`
 
-| Platform | Profile |
-|:---|:---|
-| <img src="https://cdn.simpleicons.org/github/888888" width="15"> GitHub | [walledstreet ↗](https://github.com/walledstreet) |
-| <img src="https://cdn.simpleicons.org/roblox/888888" width="15"> Roblox | [walledstreet ↗](https://www.roblox.com/search/users?keyword=walledstreet) |
-| <img src="https://cdn.simpleicons.org/discord/888888" width="15"> Discord | `walledstreet` |
+<a href="https://www.roblox.com/search/users?keyword=walledstreet"><img src="https://cdn.simpleicons.org/roblox/888888" width="16" alt="Roblox"></a> &nbsp; [Roblox](https://www.roblox.com/search/users?keyword=walledstreet) · `walledstreet`
+
+<img src="https://cdn.simpleicons.org/discord/888888" width="16" alt="Discord"> &nbsp; Discord · `walledstreet`
