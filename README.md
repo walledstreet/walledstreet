@@ -16,8 +16,14 @@
 
 <br>
 
-<div align="center">
-<a href="https://github.com/walledstreet"><img src="github-snow.svg" width="32%" alt="GitHub: walledstreet"></a>
-<a href="https://www.roblox.com/users/1010686165/profile"><img src="roblox-snow.svg" width="32%" alt="Roblox: walledstreet"></a>
-<span><strong>DISCORD</strong><br>walledstreet</span>
-</div>
+<table align="center" width="100%" border="0" cellpadding="4" cellspacing="0">
+  <tr>
+    <td width="33%" align="center"><a href="https://github.com/walledstreet"><img src="github-snow.svg" width="100%" alt="GitHub: walledstreet"></a></td>
+    <td width="33%" align="center"><a href="https://www.roblox.com/users/1010686165/profile"><img src="roblox-snow.svg" width="100%" alt="Roblox: walledstreet"></a></td>
+    <td width="33%">
+      <table width="100%" height="84" border="1" bordercolor="#606166" cellpadding="12" cellspacing="0">
+        <tr><td bgcolor="#25272b"><strong>DISCORD</strong><br>walledstreet</td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
