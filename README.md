@@ -19,5 +19,5 @@
 <div align="center">
 <a href="https://github.com/walledstreet"><img src="github-snow.svg" width="32%" alt="GitHub: walledstreet"></a>
 <a href="https://www.roblox.com/users/1010686165/profile"><img src="roblox-snow.svg" width="32%" alt="Roblox: walledstreet"></a>
-<span style="display:inline-block;box-sizing:border-box;vertical-align:middle;width:32%;height:84px;padding:14px 16px;text-align:left;border:1px solid #ffffff66;border-radius:16px;background:linear-gradient(145deg,#ffffff20,#e5e7eb0a 55%,#ffffff12);color:#fff;font-family:Arial,sans-serif"><strong style="font-size:14px;letter-spacing:.5px">DISCORD</strong><br><span style="font-size:18px;font-weight:600">walledstreet</span></span>
+<picture><img src="discord-snow.svg" width="32%" alt="Discord: walledstreet"></picture>
 </div>
