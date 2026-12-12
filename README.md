@@ -1,33 +1,25 @@
 <div align="center">
 
-<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="header.svg" alt="hello, i'm walled. now playing: god's plan by drake" width="100%"></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="header.svg" alt="Hello, I'm walled. now playing: god's plan by drake" width="100%"></a>
 
-## about
+## About
 
 I'm walledstreet, a Roblox developer focused on scripting, building systems and managing game development from start to release.
 
 <br>
 
-## work
+## Work
 
-### production
-
-Roblox game developer, producer and owner of Oxfordshire County.
-
-- game development in Luau, from core mechanics to UI and data
-- level and experience design for player retention
-- producing: planning, scheduling, scope and team coordination
-- live operations: updates, events and monetization tuning
-
-<a href="https://www.roblox.com/games/101716225967171/Oxfordshire-County-Beta"><img src="assets/oxfordshire.svg" alt="Oxfordshire County, owner. 5.48m game visits, 323.6k group members, 15.8k favorites, 50 players per server. stats as of 29 nov 2026" width="100%"></a>
-
-<p align="right"><a href="https://www.roblox.com/games/101716225967171/Oxfordshire-County-Beta">play on roblox ↗</a></p>
+- Roblox development and Luau scripting
+- Building gameplay systems and UI
+- Project planning and management
+- Team coordination and development
 
 <br>
 
-## contact
+## Contact
 
-for collaborations, freelance work or questions, find me here.
+For collaborations, freelance work or questions, find me here.
 
 | | |
 |---|---|
