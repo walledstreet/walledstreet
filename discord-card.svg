@@ -5,30 +5,31 @@
       <feGaussianBlur stdDeviation="18"/>
     </filter>
     <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#b9d1ff" stop-opacity=".26"/>
-      <stop offset=".48" stop-color="#34445f" stop-opacity=".62"/>
-      <stop offset="1" stop-color="#101722" stop-opacity=".78"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
     </linearGradient>
     <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity=".17"/>
-      <stop offset=".4" stop-color="#fff" stop-opacity=".025"/>
-      <stop offset="1" stop-color="#b9d1ff" stop-opacity=".035"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".4" stop-color="#fff" stop-opacity=".01"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".025"/>
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #aab8cf; font-size: 10px; font-weight: 600; letter-spacing: 1.8px; }
-      .name { fill: #e2e8f2; font-size: 14px; font-weight: 500; }
+      .label { fill: #b6b8bc; font-size: 10px; font-weight: 600; letter-spacing: 1.8px; }
+      .name { fill: #f0f0f0; font-size: 14px; font-weight: 500; }
     </style>
   </defs>
-  <rect x="1" y="1" width="418" height="58" rx="17" fill="#0a0f17"/>
+  <rect x="1" y="1" width="418" height="58" rx="17" fill="#0a0a0a" fill-opacity=".72"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="75" cy="4" rx="95" ry="48" fill="#9bbcff" opacity=".7"/>
-    <ellipse cx="365" cy="60" rx="88" ry="46" fill="#6486c2" opacity=".32"/>
+    <ellipse cx="75" cy="4" rx="95" ry="48" fill="#fff" opacity=".18"/>
+    <ellipse cx="365" cy="60" rx="88" ry="46" fill="#dedede" opacity=".07"/>
   </g>
-  <rect x="1" y="1" width="418" height="58" rx="17" fill="url(#frost)" stroke="#dce8ff" stroke-opacity=".27"/>
+  <rect x="1" y="1" width="418" height="58" rx="17" fill="url(#frost)" stroke="#fff" stroke-opacity=".32"/>
   <rect x="2" y="2" width="416" height="56" rx="16" fill="url(#reflection)"/>
-  <path d="M19 1.5 H401" stroke="#fff" stroke-opacity=".5" stroke-linecap="round"/>
+  <rect x="3" y="3" width="414" height="54" rx="15" fill="none" stroke="#fff" stroke-opacity=".11"/>
+  <path d="M19 1.5 H401" stroke="#fff" stroke-opacity=".62" stroke-linecap="round"/>
   <text x="25" y="24" class="label">DISCORD</text>
   <text x="25" y="44" class="name">walledstreet</text>
-  <path d="M381 38 L391 28 M384 28 H391 V35" fill="none" stroke="#c5d5ff" stroke-opacity=".75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M381 38 L391 28 M384 28 H391 V35" fill="none" stroke="#f0f0f0" stroke-opacity=".75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

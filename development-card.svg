@@ -5,37 +5,38 @@
       <feGaussianBlur stdDeviation="22"/>
     </filter>
     <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#b9d1ff" stop-opacity=".26"/>
-      <stop offset=".48" stop-color="#34445f" stop-opacity=".62"/>
-      <stop offset="1" stop-color="#101722" stop-opacity=".78"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
     </linearGradient>
     <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity=".17"/>
-      <stop offset=".4" stop-color="#fff" stop-opacity=".025"/>
-      <stop offset="1" stop-color="#b9d1ff" stop-opacity=".035"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".4" stop-color="#fff" stop-opacity=".01"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".025"/>
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #aab8cf; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
-      .body { fill: #e2e8f2; font-size: 14px; }
-      .detail { fill: #aab8cf; font-size: 10px; letter-spacing: .7px; }
+      .label { fill: #b6b8bc; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
+      .body { fill: #f0f0f0; font-size: 14px; }
+      .detail { fill: #b6b8bc; font-size: 10px; letter-spacing: .7px; }
     </style>
   </defs>
-  <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0f17"/>
+  <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#9bbcff" opacity=".72"/>
-    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#6486c2" opacity=".38"/>
+    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#fff" opacity=".2"/>
+    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#dedede" opacity=".08"/>
   </g>
-  <rect x="1" y="1" width="418" height="238" rx="22" fill="url(#frost)" stroke="#dce8ff" stroke-opacity=".27"/>
+  <rect x="1" y="1" width="418" height="238" rx="22" fill="url(#frost)" stroke="#fff" stroke-opacity=".32"/>
   <rect x="2" y="2" width="416" height="236" rx="21" fill="url(#reflection)"/>
-  <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".55" stroke-linecap="round"/>
+  <rect x="3" y="3" width="414" height="234" rx="20" fill="none" stroke="#fff" stroke-opacity=".11"/>
+  <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".62" stroke-linecap="round"/>
   <text x="26" y="40" class="label">DEVELOPMENT</text>
-  <circle cx="29" cy="88" r="2.5" fill="#c7d7f4"/>
+  <circle cx="29" cy="88" r="2.5" fill="#e2e2e2"/>
   <text x="42" y="93" class="body">Roblox development</text>
   <text x="42" y="114" class="body">and Luau scripting</text>
-  <circle cx="29" cy="151" r="2.5" fill="#c7d7f4"/>
+  <circle cx="29" cy="151" r="2.5" fill="#e2e2e2"/>
   <text x="42" y="156" class="body">Gameplay systems</text>
   <text x="42" y="177" class="body">and production</text>
-  <path d="M26 198 H394" stroke="#dce8ff" stroke-opacity=".15"/>
+  <path d="M26 198 H394" stroke="#fff" stroke-opacity=".15"/>
   <text x="26" y="222" class="detail">FROM CONCEPT TO RELEASE</text>
 </svg>
