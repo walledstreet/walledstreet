@@ -5,7 +5,7 @@
 <br>
 
 <div align="center">
-<img src="profile-summary.svg?v=29" width="100%" alt="About walledstreet: Roblox developer working across scripting, game systems, production, and project management.">
+<picture><img src="profile-summary.svg?v=29" width="100%" alt="About walledstreet: Roblox developer working across scripting, game systems, production, and project management."></picture>
 </div>
 
 <br>
