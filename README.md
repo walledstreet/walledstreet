@@ -2,25 +2,25 @@
 <div align="center">
 
 <a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn">
-<img src="./header-new.svg" width="100%" alt="Hello, I'm walled">
+<img src="./header-new.svg" width="100%" alt="Hello, I'm walled. Now playing: God's Plan by Drake">
 </a>
 
 </div>
 
-<div align="left">
+<br>
 
 ## about
 
-I'm walledstreet, a Roblox developer working across scripting, systems and production. I handle both technical development and project management, taking games from initial concepts through to release.
+I'm walledstreet, a Roblox developer working across scripting, systems and production. I handle both the technical development and project management involved in taking games from initial concepts through to release.
 
 <br>
 
-## development
+## work
 
-- Roblox development and Luau scripting
-- Gameplay systems, mechanics and UI
-- Project planning and scheduling
-- Team coordination and management
+&#45; Roblox development and Luau scripting<br>
+&#45; Gameplay systems, mechanics and UI development<br>
+&#45; Project planning, scheduling and management<br>
+&#45; Team coordination and project delivery
 
 <br>
 
@@ -28,10 +28,17 @@ I'm walledstreet, a Roblox developer working across scripting, systems and produ
 
 Open to collaborations, freelance work and development opportunities.
 
-| | |
-|:---|:---|
-| GitHub | [walledstreet ↗](https://github.com/walledstreet) |
-| Roblox | [walledstreet ↗](https://www.roblox.com/search/users?keyword=walledstreet) |
-| Discord | `walledstreet` |
-
-</div>
+<p>
+<a href="https://github.com/walledstreet">
+<img src="https://cdn.simpleicons.org/github/888888" width="16" alt="GitHub">
+&nbsp; GitHub
+</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://www.roblox.com/search/users?keyword=walledstreet">
+<img src="https://cdn.simpleicons.org/roblox/888888" width="16" alt="Roblox">
+&nbsp; Roblox
+</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/discord/888888" width="16" alt="Discord">
+&nbsp; Discord: <code>walledstreet</code>
+</p>
