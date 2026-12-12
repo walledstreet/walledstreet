@@ -13,12 +13,12 @@ I'm walledstreet, a Roblox developer focused on scripting, building systems and 
 
 <br>
 
-## work
+## Work
 
-Roblox development and Luau scripting<br>
-Building gameplay systems and UI<br>
-Project planning and management<br>
-Team coordination and development
+- Roblox development and Luau scripting<br>
+- Building gameplay systems and UI<br>
+- Project planning and management<br>
+- Team coordination and development
 
 <br>
 
