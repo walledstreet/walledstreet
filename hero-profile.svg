@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Hi, I'm walled. Now playing God's Plan by Drake." xmlns:c2pa="http://c2pa.org/manifest">
   <style>
-    :root { --fg: #f7f7f8; --soft: #bfc1c4; --pill: #ffffff0c; --line: #ffffff38; }
+    :root { --fg: #f7f7f8; --soft: #d0d1d3; --pill: #ffffff12; --line: #ffffff58; }
     text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-    .title { fill: var(--fg); font-size: 46px; font-weight: 600; letter-spacing: -1px; }
+    .title { fill: var(--fg); font-family: "Trebuchet MS", "Arial Rounded MT Bold", Arial, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -1.5px; }
     .accent { fill: url(#accent); }
     .song { fill: var(--fg); font-size: 14px; font-weight: 500; }
     .artist { fill: var(--soft); font-size: 12px; }
@@ -39,14 +39,14 @@
       <feGaussianBlur stdDeviation="30"/>
     </filter>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#202123"/>
-      <stop offset=".52" stop-color="#111214"/>
-      <stop offset="1" stop-color="#191a1c"/>
+      <stop offset="0" stop-color="#292a2c"/>
+      <stop offset=".52" stop-color="#1b1c1e"/>
+      <stop offset="1" stop-color="#242527"/>
     </linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
-      <stop offset=".52" stop-color="#fff" stop-opacity=".015"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".055"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".16"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#d87683"/>
@@ -56,11 +56,11 @@
 
   <rect x="1" y="1" width="838" height="198" rx="26" fill="#0b0c0e"/>
   <g clip-path="url(#hero-clip)" filter="url(#diffusion)">
-    <ellipse cx="760" cy="8" rx="220" ry="105" fill="#ffffff" opacity=".16"/>
-    <ellipse cx="475" cy="205" rx="270" ry="70" fill="#dfe1e4" opacity=".08"/>
+    <ellipse cx="760" cy="8" rx="220" ry="105" fill="#ffffff" opacity=".24"/>
+    <ellipse cx="475" cy="205" rx="270" ry="70" fill="#dfe1e4" opacity=".14"/>
   </g>
   <rect x="1" y="1" width="838" height="198" rx="26"
-        fill="url(#bg)" stroke="#dfe1e4" stroke-opacity=".28"/>
+        fill="url(#bg)" stroke="#fff" stroke-opacity=".42"/>
   <rect x="2" y="2" width="836" height="196" rx="25" fill="url(#sheen)"/>
   <rect x="4" y="4" width="832" height="192" rx="23" fill="none" stroke="#fff" stroke-opacity=".1"/>
   <path d="M27 1.5 H813" stroke="#fff" stroke-opacity=".48" stroke-linecap="round"/>
@@ -86,5 +86,5 @@
     </g>
   </g>
 
-  <text class="title rise d2" x="40" y="143">Hi, I'm <tspan class="accent">walled</tspan></text>
+  <text class="title rise d2" x="40" y="143">hi, i'm <tspan class="accent">walled</tspan></text>
 </svg>
