@@ -1,38 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-label="About and development cards">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="404" viewBox="0 0 840 404" role="img" aria-label="About and development glass cards">
   <defs>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2230"/><stop offset=".52" stop-color="#111723"/><stop offset="1" stop-color="#0d121c"/></linearGradient>
-    <radialGradient id="glow" cx="12%" cy="0%" r="100%"><stop offset="0" stop-color="#9bb9ff" stop-opacity=".16"/><stop offset="1" stop-color="#9bb9ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#c5d5ff" stop-opacity=".05"/></linearGradient>
+    <clipPath id="about-clip"><rect x="1" y="1" width="838" height="172" rx="22"/></clipPath>
+    <clipPath id="development-clip"><rect x="1" y="1" width="838" height="208" rx="22"/></clipPath>
+    <filter id="diffusion" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9d1ff" stop-opacity=".26"/>
+      <stop offset=".48" stop-color="#34445f" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#101722" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".17"/>
+      <stop offset=".4" stop-color="#fff" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#b9d1ff" stop-opacity=".035"/>
+    </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #b6c4df; font-size: 10px; font-weight: 600; letter-spacing: 2px; }
-      .body { fill: #d7deeb; font-size: 13px; }
-      .detail { fill: #9aa8c0; font-size: 10px; letter-spacing: 1px; }
+      .label { fill: #aab8cf; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
+      .body { fill: #e2e8f2; font-size: 14px; }
+      .detail { fill: #aab8cf; font-size: 10px; letter-spacing: .7px; }
     </style>
   </defs>
   <g>
-    <rect x="1" y="1" width="838" height="148" rx="22" fill="url(#glass)" stroke="#d7e2ff" stroke-opacity=".2"/>
-    <rect x="1.5" y="1.5" width="837" height="147" rx="21" fill="url(#glow)"/>
-    <rect x="1.5" y="1.5" width="837" height="147" rx="21" fill="url(#sheen)"/>
-    <path d="M23 1.5 H817" stroke="#fff" stroke-opacity=".22" stroke-linecap="round"/>
-    <circle cx="30" cy="31" r="3" fill="#a9c5ff"/>
-    <text x="42" y="35" class="label">ABOUT</text>
-    <text x="28" y="70" class="body">I'm walledstreet, a Roblox developer working across scripting, systems and production.</text>
-    <text x="28" y="101" class="body">I handle both the technical development and project management involved in taking games from initial concepts</text>
-    <text x="28" y="123" class="body">through to release.</text>
+    <rect x="1" y="1" width="838" height="172" rx="22" fill="#0a0f17"/>
+    <g clip-path="url(#about-clip)" filter="url(#diffusion)">
+      <ellipse cx="145" cy="4" rx="170" ry="76" fill="#9bbcff" opacity=".75"/>
+      <ellipse cx="610" cy="150" rx="250" ry="72" fill="#6486c2" opacity=".32"/>
+    </g>
+    <rect x="1" y="1" width="838" height="172" rx="22" fill="url(#frost)" stroke="#dce8ff" stroke-opacity=".27"/>
+    <rect x="2" y="2" width="836" height="170" rx="21" fill="url(#reflection)"/>
+    <path d="M23 1.5 H817" stroke="#fff" stroke-opacity=".55" stroke-linecap="round"/>
+    <text x="30" y="39" class="label">ABOUT</text>
+    <text x="30" y="78" class="body">I'm walledstreet, a Roblox developer working across scripting, systems and production.</text>
+    <text x="30" y="112" class="body">I handle both the technical development and project management involved in taking games from</text>
+    <text x="30" y="136" class="body">initial concepts through to release.</text>
   </g>
-  <g transform="translate(0 166)">
-    <rect x="1" y="1" width="838" height="162" rx="22" fill="url(#glass)" stroke="#d7e2ff" stroke-opacity=".2"/>
-    <rect x="1.5" y="1.5" width="837" height="161" rx="21" fill="url(#glow)"/>
-    <rect x="1.5" y="1.5" width="837" height="161" rx="21" fill="url(#sheen)"/>
-    <path d="M23 1.5 H817" stroke="#fff" stroke-opacity=".22" stroke-linecap="round"/>
-    <circle cx="30" cy="31" r="3" fill="#a9c5ff"/>
-    <text x="42" y="35" class="label">DEVELOPMENT</text>
-    <circle cx="31" cy="66" r="2.5" fill="#a9c5ff"/>
-    <text x="44" y="71" class="body">Roblox development and Luau scripting</text>
-    <circle cx="31" cy="96" r="2.5" fill="#a9c5ff"/>
-    <text x="44" y="101" class="body">Gameplay systems and production</text>
-    <path d="M28 119 H812" stroke="#d7e2ff" stroke-opacity=".1"/>
-    <text x="28" y="143" class="detail">FROM INITIAL CONCEPTS THROUGH TO RELEASE</text>
+  <g transform="translate(0 194)">
+    <rect x="1" y="1" width="838" height="208" rx="22" fill="#0a0f17"/>
+    <g clip-path="url(#development-clip)" filter="url(#diffusion)">
+      <ellipse cx="145" cy="4" rx="170" ry="76" fill="#9bbcff" opacity=".75"/>
+      <ellipse cx="700" cy="200" rx="250" ry="90" fill="#6486c2" opacity=".34"/>
+    </g>
+    <rect x="1" y="1" width="838" height="208" rx="22" fill="url(#frost)" stroke="#dce8ff" stroke-opacity=".27"/>
+    <rect x="2" y="2" width="836" height="206" rx="21" fill="url(#reflection)"/>
+    <path d="M23 1.5 H817" stroke="#fff" stroke-opacity=".55" stroke-linecap="round"/>
+    <text x="30" y="40" class="label">DEVELOPMENT</text>
+    <circle cx="33" cy="80" r="2.5" fill="#c7d7f4"/>
+    <text x="46" y="85" class="body">Roblox development and Luau scripting</text>
+    <circle cx="33" cy="116" r="2.5" fill="#c7d7f4"/>
+    <text x="46" y="121" class="body">Gameplay systems and production</text>
+    <path d="M30 154 H810" stroke="#dce8ff" stroke-opacity=".15"/>
+    <text x="30" y="180" class="detail">FROM CONCEPT TO RELEASE</text>
   </g>
 </svg>
