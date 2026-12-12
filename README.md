@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn">
-<img src="drake.svg" width="100%" alt="Hello, I'm walled. Now playing: God's Plan by Drake">
+<img src="drakeglass.svg" width="100%" alt="Hello, I'm walled. Now playing: God's Plan by Drake">
 </a>
 
 <br>
