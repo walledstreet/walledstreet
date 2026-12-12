@@ -9,35 +9,19 @@
       text { font-family: "Segoe UI", Arial, sans-serif; }
       .label { fill: #fff; font-size: 14px; font-weight: 700; letter-spacing: .5px; }
       .name { fill: #fff; font-size: 18px; font-weight: 600; }
-      .snowflake { transform-box: fill-box; animation: snowfall 14s linear infinite; }
+      .snowflake { transform-box: fill-box; animation: snowfall 14s linear infinite, snowfade 14s ease-in-out infinite; animation-delay: -5s; }
       .snowflake:nth-child(even) { animation-delay: -7s; }
 
-      @keyframes snowfall { from { transform: translateY(-100px); } to { transform: translateY(100px); } }
+      @keyframes snowfall { from { transform: translateY(-84px); } to { transform: translateY(84px); } }
+      @keyframes snowfade { 0%, 18% { opacity: 0; } 28%, 68% { opacity: .95; } 82%, 100% { opacity: 0; } }
       @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; } }
     </style>
-      <linearGradient id="snowFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="84">
-      <stop offset="0" stop-color="#000"/>
-      <stop offset=".12" stop-color="#fff"/>
-      <stop offset=".88" stop-color="#fff"/>
-      <stop offset="1" stop-color="#000"/>
-    </linearGradient>
-    <mask id="snowMask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="280" height="84">
-      <rect x="0" y="0" width="280" height="84" fill="url(#snowFade)"/>
-    </mask>
   </defs>
   <rect x="1" y="1" width="278" height="82" rx="16" fill="url(#frost)" stroke="#fff" stroke-opacity=".38"/>
   <path d="M16 1.5 H264" stroke="#fff" stroke-opacity=".34" stroke-linecap="round"/>
-  <g fill="#fff" aria-hidden="true" mask="url(#snowMask)">
-    <circle class="snowflake" cx="226" cy="18" r="1.4" opacity=".35"/>
-    <circle class="snowflake" cx="254" cy="41" r="1.6" opacity=".34"/>
-    <circle class="snowflake" cx="208" cy="68" r="1.2" opacity=".36"/>
-    <circle class="snowflake" cx="263" cy="25" r="1.4" opacity=".35"/>
-    <circle class="snowflake" cx="170" cy="18" r="1.3" opacity=".34"/>
-    <circle class="snowflake" cx="184" cy="70" r="1.5" opacity=".36"/>
-    <circle class="snowflake" cx="239" cy="67" r="1.2" opacity=".35"/>
-    <circle class="snowflake" cx="144" cy="25" r="1.1" opacity=".34"/>
-    <g class="snowflake" opacity=".95"><g transform="translate(184 23)" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5"/><path d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(60)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(120)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(180)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(240)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(300)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><circle cx="0" cy="0" r="1" fill="#fff" stroke="none"/></g></g>
-    <g class="snowflake" opacity=".95"><g transform="translate(243 63)" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5"/><path d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(60)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(120)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(180)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(240)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><path transform="rotate(300)" d="M0-5.5L-2.1-7.6M0-5.5L2.1-7.6"/><circle cx="0" cy="0" r="1" fill="#fff" stroke="none"/></g></g>
+  <g fill="#fff" aria-hidden="true">
+    <g class="snowflake" opacity=".95"><g transform="translate(245 42)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M0-12V12M-10.4-6L10.4 6M-10.4 6L10.4-6"/><path d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><path transform="rotate(60)" d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path transform="rotate(60)" d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><path transform="rotate(120)" d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path transform="rotate(120)" d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><path transform="rotate(180)" d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path transform="rotate(180)" d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><path transform="rotate(240)" d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path transform="rotate(240)" d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><path transform="rotate(300)" d="M0-5L-3.5-8.5M0-5L3.5-8.5"/><path transform="rotate(300)" d="M0-1.5L-2.5-4M0-1.5L2.5-4"/><circle cx="0" cy="0" r="1.4" fill="#fff" stroke="none"/></g></g>
+
   </g>
   <text x="18" y="34" class="label">ROBLOX</text>
   <text x="18" y="62" class="name">walledstreet</text>
