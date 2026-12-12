@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=2000&color=8B949E&center=true&vCenter=true&width=500&lines=Roblox+Developer;Luau+Scripting;Gameplay+Systems;Project+Management" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=2000&color=8B949E&center=true&vCenter=true&width=500&lines=Roblox+Developer;Luau+Scripting;Gameplay+Systems;Project+Management;Long+Live+Pip" alt="Typing animation">
 
 </div>
 
