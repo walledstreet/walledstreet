@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn">
@@ -55,4 +54,3 @@ Open to collaborations, freelance work and development opportunities.
 <td><code>walledstreet</code></td>
 </tr>
 </table>
-```
