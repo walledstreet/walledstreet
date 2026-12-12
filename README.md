@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="header.svg" alt="Hello, I'm walled. now playing: god's plan by drake" width="100%"></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn">
+  <img src="./header.svg" alt="Hello, I'm walled. Now playing: God's Plan by Drake" width="100%">
+</a>
 
 </div>
 
@@ -15,10 +17,10 @@ I'm walledstreet, a Roblox developer focused on scripting, building systems and 
 
 ## Work
 
-- Roblox development and Luau scripting<br>
-- Building gameplay systems and UI<br>
-- Project planning and management<br>
-- Team coordination and development
+&#45; Roblox development and Luau scripting<br>
+&#45; Building gameplay systems and UI<br>
+&#45; Project planning and management<br>
+&#45; Team coordination and development
 
 <br>
 
