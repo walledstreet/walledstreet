@@ -5,13 +5,7 @@
 <img src="./header-new.svg" width="100%" alt="Hello, I'm walled">
 </a>
 
-<br>
-
-<sub>ROBLOX DEVELOPER &nbsp;·&nbsp; BUILDER &nbsp;·&nbsp; SCRIPTING</sub>
-
 </div>
-
-<br>
 
 <div align="left">
 
@@ -27,17 +21,6 @@ I'm walledstreet, a Roblox developer working across scripting, systems and proje
 - Gameplay systems and UI development
 - Project planning and management
 - Team coordination and delivery
-
-<br>
-
-## tech stack
-
-<p>
-<img src="https://img.shields.io/badge/Luau-24272e?style=flat-square&logo=lua&logoColor=white">
-<img src="https://img.shields.io/badge/Roblox_Studio-24272e?style=flat-square&logo=roblox&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-24272e?style=flat-square&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/Discord-24272e?style=flat-square&logo=discord&logoColor=white">
-</p>
 
 <br>
 
