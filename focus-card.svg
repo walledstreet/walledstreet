@@ -7,7 +7,7 @@
     </linearGradient>
     <style>
       text { font-family: "Segoe UI", Arial, sans-serif; }
-      .heading { fill: #e4e6e9; font-size: 18px; font-weight: 700; letter-spacing: 1.5px; }
+      .heading { fill: #e4e6e9; font-size: 18px; font-weight: 700; letter-spacing: .5px; }
       .item { fill: #fff; font-size: 14px; font-weight: 600; }
       .detail { fill: #d3d5d8; font-size: 10px; font-weight: 600; letter-spacing: .4px; }
     </style>
