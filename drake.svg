@@ -50,7 +50,7 @@
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="838" height="228" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
+  <rect x="1" y="1" width="838" height="228" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#hero-clip)" filter="url(#diffusion)">
     <ellipse cx="145" cy="4" rx="170" ry="90" fill="#fff" opacity=".2"/>
     <ellipse cx="700" cy="220" rx="260" ry="90" fill="#dedede" opacity=".08"/>

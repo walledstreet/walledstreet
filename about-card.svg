@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="174" viewBox="0 0 840 174" role="img" aria-label="About walledstreet">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="About walledstreet">
   <defs>
-    <clipPath id="card-clip"><rect x="1" y="1" width="838" height="172" rx="22"/></clipPath>
+    <clipPath id="card-clip"><rect x="1" y="1" width="838" height="188" rx="24"/></clipPath>
     <filter id="diffusion" x="-30%" y="-100%" width="160%" height="300%">
       <feGaussianBlur stdDeviation="28"/>
     </filter>
@@ -16,21 +16,21 @@
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #b6b8bc; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
-      .body { fill: #f0f0f0; font-size: 14px; }
+      .label { fill: #ededed; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; }
+      .body { fill: #fff; font-size: 18px; }
     </style>
   </defs>
-  <rect x="1" y="1" width="838" height="172" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
+  <rect x="1" y="1" width="838" height="188" rx="24" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="145" cy="4" rx="170" ry="76" fill="#fff" opacity=".2"/>
-    <ellipse cx="610" cy="150" rx="250" ry="72" fill="#dedede" opacity=".08"/>
+    <ellipse cx="145" cy="4" rx="170" ry="76" fill="#fff" opacity=".1"/>
+    <ellipse cx="610" cy="165" rx="250" ry="72" fill="#dedede" opacity=".04"/>
   </g>
-  <rect x="1" y="1" width="838" height="172" rx="22" fill="url(#frost)" stroke="#fff" stroke-opacity=".32"/>
-  <rect x="2" y="2" width="836" height="170" rx="21" fill="url(#reflection)"/>
-  <rect x="3" y="3" width="834" height="168" rx="20" fill="none" stroke="#fff" stroke-opacity=".11"/>
-  <path d="M23 1.5 H817" stroke="#fff" stroke-opacity=".62" stroke-linecap="round"/>
-  <text x="30" y="39" class="label">ABOUT</text>
-  <text x="30" y="78" class="body">I'm walledstreet, a Roblox developer working across scripting, systems and production.</text>
-  <text x="30" y="112" class="body">I handle both the technical development and project management involved in taking games from</text>
-  <text x="30" y="136" class="body">initial concepts through to release.</text>
+  <rect x="1" y="1" width="838" height="188" rx="24" fill="url(#frost)" stroke="#fff" stroke-opacity=".4"/>
+  <rect x="3" y="3" width="834" height="184" rx="22" fill="url(#reflection)"/>
+  <rect x="4" y="4" width="832" height="182" rx="21" fill="none" stroke="#fff" stroke-opacity=".16"/>
+  <path d="M25 1.5 H815" stroke="#fff" stroke-opacity=".72" stroke-linecap="round"/>
+  <text x="30" y="42" class="label">ABOUT</text>
+  <text x="30" y="87" class="body">I'm walledstreet, a Roblox developer working across scripting, systems and production.</text>
+  <text x="30" y="123" class="body">I handle both the technical development and project management involved in taking games</text>
+  <text x="30" y="151" class="body">from initial concepts through to release.</text>
 </svg>

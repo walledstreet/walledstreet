@@ -16,27 +16,25 @@
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #b6b8bc; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
-      .body { fill: #f0f0f0; font-size: 14px; }
-      .detail { fill: #b6b8bc; font-size: 10px; letter-spacing: .7px; }
+      .label { fill: #f0f0f0; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; }
+      .body { fill: #fff; font-size: 18px; }
+      .detail { fill: #e0e0e0; font-size: 12px; letter-spacing: .5px; }
     </style>
   </defs>
-  <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
+  <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#fff" opacity=".2"/>
-    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#dedede" opacity=".08"/>
+    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#fff" opacity=".1"/>
+    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#dedede" opacity=".04"/>
   </g>
-  <rect x="1" y="1" width="418" height="238" rx="22" fill="url(#frost)" stroke="#fff" stroke-opacity=".32"/>
-  <rect x="2" y="2" width="416" height="236" rx="21" fill="url(#reflection)"/>
-  <rect x="3" y="3" width="414" height="234" rx="20" fill="none" stroke="#fff" stroke-opacity=".11"/>
-  <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".62" stroke-linecap="round"/>
+  <rect x="1" y="1" width="418" height="238" rx="24" fill="url(#frost)" stroke="#fff" stroke-opacity=".4"/>
+  <rect x="3" y="3" width="414" height="234" rx="22" fill="url(#reflection)"/>
+  <rect x="4" y="4" width="412" height="232" rx="21" fill="none" stroke="#fff" stroke-opacity=".16"/>
+  <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".72" stroke-linecap="round"/>
   <text x="26" y="40" class="label">DEVELOPMENT</text>
-  <circle cx="29" cy="88" r="2.5" fill="#e2e2e2"/>
-  <text x="42" y="93" class="body">Roblox development</text>
-  <text x="42" y="114" class="body">and Luau scripting</text>
-  <circle cx="29" cy="151" r="2.5" fill="#e2e2e2"/>
-  <text x="42" y="156" class="body">Gameplay systems</text>
-  <text x="42" y="177" class="body">and production</text>
-  <path d="M26 198 H394" stroke="#fff" stroke-opacity=".15"/>
-  <text x="26" y="222" class="detail">FROM CONCEPT TO RELEASE</text>
+  <circle cx="29" cy="94" r="3" fill="#e2e2e2"/>
+  <text x="44" y="100" class="body">Roblox development and Luau scripting</text>
+  <circle cx="29" cy="151" r="3" fill="#e2e2e2"/>
+  <text x="44" y="157" class="body">Gameplay systems and production</text>
+  <path d="M26 188 H394" stroke="#fff" stroke-opacity=".18"/>
+  <text x="26" y="217" class="detail">FROM CONCEPT TO RELEASE</text>
 </svg>

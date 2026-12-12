@@ -17,13 +17,13 @@
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #b6b8bc; font-size: 11px; font-weight: 600; letter-spacing: 2px; }
-      .body { fill: #f0f0f0; font-size: 14px; }
-      .detail { fill: #b6b8bc; font-size: 10px; letter-spacing: .7px; }
+      .label { fill: #ededed; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; }
+      .body { fill: #fff; font-size: 18px; }
+      .detail { fill: #e0e0e0; font-size: 12px; letter-spacing: .5px; }
     </style>
   </defs>
   <g>
-    <rect x="1" y="1" width="838" height="172" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
+    <rect x="1" y="1" width="838" height="172" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
     <g clip-path="url(#about-clip)" filter="url(#diffusion)">
       <ellipse cx="145" cy="4" rx="170" ry="76" fill="#fff" opacity=".2"/>
       <ellipse cx="610" cy="150" rx="250" ry="72" fill="#dedede" opacity=".08"/>
@@ -38,7 +38,7 @@
     <text x="30" y="136" class="body">initial concepts through to release.</text>
   </g>
   <g transform="translate(0 194)">
-    <rect x="1" y="1" width="838" height="208" rx="22" fill="#0a0a0a" fill-opacity=".72"/>
+    <rect x="1" y="1" width="838" height="208" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
     <g clip-path="url(#development-clip)" filter="url(#diffusion)">
       <ellipse cx="145" cy="4" rx="170" ry="76" fill="#fff" opacity=".2"/>
       <ellipse cx="700" cy="200" rx="250" ry="90" fill="#dedede" opacity=".08"/>
