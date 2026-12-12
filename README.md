@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://open.spotify.com/track/41bIQPBE1lFN0mmw6Lmssz"><img src="white-glass-hero.svg?v=32" width="100%" alt="hi, i'm walled. Now playing 21 Questions by 50 Cent and Nate Dogg."></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="white-glass-hero.svg?v=31" width="100%" alt="hi, i'm walled. Now playing God's Plan by Drake."></a>
 </div>
 
 <br>
