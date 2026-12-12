@@ -11,110 +11,17 @@
 
 <br><br>
 
-# walledstreet
-
-**Roblox Developer · Systems Engineer · Project Manager**
-
-Building experiences from concept to release.
-
-<br>
-
 </div>
 
 ---
 
 <div align="center">
 
-## ABOUT ME
-
-<img src="glass-cards.svg" width="100%" alt="Liquid Glass developer cards">
+<img src="assets/glass-cards.svg" width="100%" alt="About and work">
 
 </div>
 
 <br>
-
-<div align="center">
-
-## WHAT I DO
-
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### ⚙️ Development
-
-<br>
-
-**Roblox Development**
-
-Luau scripting
-
-Gameplay systems
-
-Mechanics development
-
-UI development
-
-</td>
-<td width="50%" align="center">
-
-### ◈ Production
-
-<br>
-
-**Project Management**
-
-Project planning
-
-Scheduling
-
-Team coordination
-
-Development delivery
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-## MY APPROACH
-
-</div>
-
-<table>
-<tr>
-<td align="center">
-
-**01 — PLAN**
-
-<sub>Turning concepts into structured development plans.</sub>
-
-</td>
-<td align="center">
-
-**02 — BUILD**
-
-<sub>Developing systems, mechanics and experiences.</sub>
-
-</td>
-<td align="center">
-
-**03 — DELIVER**
-
-<sub>Coordinating development through to release.</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
----
 
 <div align="center">
 
@@ -124,56 +31,42 @@ Open to collaborations, freelance work and development opportunities.
 
 <br>
 
-<table>
+<table width="100%">
 <tr>
 <td align="center" width="33%">
 
 <a href="https://github.com/walledstreet">
-
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="25" alt="GitHub">
-
+<img src="https://cdn.simpleicons.org/github/888888" width="20" alt="GitHub">
 <br><br>
-
-**GitHub**
-
-<sub>@walledstreet</sub>
-
+<strong>GitHub</strong>
+<br>
+<sub>walledstreet ↗</sub>
 </a>
 
 </td>
+
 <td align="center" width="33%">
 
 <a href="https://www.roblox.com/search/users?keyword=walledstreet">
-
-<img src="https://cdn.simpleicons.org/roblox/FFFFFF" width="25" alt="Roblox">
-
+<img src="https://cdn.simpleicons.org/roblox/888888" width="20" alt="Roblox">
 <br><br>
-
-**Roblox**
-
-<sub>@walledstreet</sub>
-
+<strong>Roblox</strong>
+<br>
+<sub>walledstreet ↗</sub>
 </a>
 
 </td>
+
 <td align="center" width="33%">
 
-<img src="https://cdn.simpleicons.org/discord/FFFFFF" width="25" alt="Discord">
-
+<img src="https://cdn.simpleicons.org/discord/888888" width="20" alt="Discord">
 <br><br>
-
-**Discord**
-
+<strong>Discord</strong>
+<br>
 <sub>walledstreet</sub>
 
 </td>
 </tr>
 </table>
-
-<br><br>
-
-<sub>Designed with simplicity in mind.</sub>
-
-<sub>© walledstreet</sub>
 
 </div>
