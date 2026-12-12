@@ -19,5 +19,5 @@
 <div align="center">
 <a href="https://github.com/walledstreet"><img src="github-snow.svg" width="32%" alt="GitHub: walledstreet"></a>
 <a href="https://www.roblox.com/users/1010686165/profile"><img src="roblox-snow.svg" width="32%" alt="Roblox: walledstreet"></a>
-<img src="discord-snow.svg" width="32%" alt="Discord: walledstreet">
+<a href="https://walledstreet.github.io/walledstreet/discord.html"><img src="discord-snow.svg" width="32%" alt="Copy Discord username: walledstreet"></a>
 </div>
