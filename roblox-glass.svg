@@ -26,6 +26,8 @@
     <circle class="snowflake" cx="184" cy="70" r="1.5" opacity=".36"/>
     <circle class="snowflake" cx="239" cy="67" r="1.2" opacity=".35"/>
     <circle class="snowflake" cx="144" cy="25" r="1.1" opacity=".34"/>
+    <g class="snowflake"><g transform="translate(184 23)" fill="none" stroke="#fff" stroke-width=".8" stroke-linecap="round" opacity=".85"><path d="M0-5V5M-4.3-2.5L4.3 2.5M-4.3 2.5L4.3-2.5M0-5L-1.2-3.7M0-5L1.2-3.7M0 5L-1.2 3.7M0 5L1.2 3.7M4.3-2.5L3-2.5M4.3-2.5L3.6-1.2M-4.3-2.5L-3-2.5M-4.3-2.5L-3.6-1.2M4.3 2.5L3 2.5M4.3 2.5L3.6 1.2M-4.3 2.5L-3 2.5M-4.3 2.5L-3.6 1.2"/></g></g>
+    <g class="snowflake"><g transform="translate(243 63)" fill="none" stroke="#fff" stroke-width=".8" stroke-linecap="round" opacity=".85"><path d="M0-5V5M-4.3-2.5L4.3 2.5M-4.3 2.5L4.3-2.5M0-5L-1.2-3.7M0-5L1.2-3.7M0 5L-1.2 3.7M0 5L1.2 3.7M4.3-2.5L3-2.5M4.3-2.5L3.6-1.2M-4.3-2.5L-3-2.5M-4.3-2.5L-3.6-1.2M4.3 2.5L3 2.5M4.3 2.5L3.6 1.2M-4.3 2.5L-3 2.5M-4.3 2.5L-3.6 1.2"/></g></g>
   </g>
   <text x="18" y="34" class="label">ROBLOX</text>
   <text x="18" y="62" class="name">walledstreet</text>
