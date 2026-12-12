@@ -14,7 +14,6 @@ I'm walledstreet, a Roblox developer focused on scripting, building systems and 
 <br>
 
 ## work
-
 - Roblox development and Luau scripting
 - Building gameplay systems and UI
 - Project planning and management
