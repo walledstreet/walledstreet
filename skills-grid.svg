@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" role="img" aria-label="Skills and focus: Roblox development, Luau scripting, gameplay systems, production, project management, and release delivery">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#e5e7eb" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; }
+      .heading { fill: #f7f7f8; font-family: "Trebuchet MS", Arial, sans-serif; font-size: 19px; font-weight: 700; }
+      .skill { fill: #f7f7f8; font-size: 15px; font-weight: 600; }
+      .symbol { fill: #fff; font-size: 15px; font-weight: 700; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="838" height="222" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".3"/>
+  <path d="M20 1.5 H820" stroke="#fff" stroke-opacity=".34" stroke-linecap="round"/>
+  <text x="24" y="37" class="heading">WHAT I WORK ON</text>
+  <g>
+    <rect x="24" y="54" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="294" y="54" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="564" y="54" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="24" y="136" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="294" y="136" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+    <rect x="564" y="136" width="252" height="66" rx="12" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".12"/>
+  </g>
+  <g fill="#902030">
+    <rect x="40" y="72" width="30" height="30" rx="8"/>
+    <rect x="310" y="72" width="30" height="30" rx="8"/>
+    <rect x="580" y="72" width="30" height="30" rx="8"/>
+    <rect x="40" y="154" width="30" height="30" rx="8"/>
+    <rect x="310" y="154" width="30" height="30" rx="8"/>
+    <rect x="580" y="154" width="30" height="30" rx="8"/>
+  </g>
+  <text x="55" y="93" class="symbol">R</text>
+  <text x="325" y="93" class="symbol">L</text>
+  <text x="595" y="93" class="symbol">G</text>
+  <text x="55" y="175" class="symbol">P</text>
+  <text x="325" y="175" class="symbol">M</text>
+  <text x="595" y="175" class="symbol">C</text>
+  <text x="82" y="94" class="skill">Roblox development</text>
+  <text x="352" y="94" class="skill">Luau scripting</text>
+  <text x="622" y="94" class="skill">Gameplay systems</text>
+  <text x="82" y="176" class="skill">Production planning</text>
+  <text x="352" y="176" class="skill">Project management</text>
+  <text x="622" y="176" class="skill">Concept to release</text>
+</svg>
