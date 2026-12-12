@@ -1,6 +1,6 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="900" height="455" viewBox="0 0 900 455">
+     width="900" height="440" viewBox="0 0 900 440">
 
   <defs>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
@@ -34,30 +34,36 @@
     <style>
       .label {
         fill: #929ba9;
-        font-family: Arial, sans-serif;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
         font-size: 11px;
+        font-weight: 500;
         letter-spacing: 2px;
       }
-      .heading {
-        fill: #f0f2f6;
-        font-family: Arial, sans-serif;
-        font-size: 21px;
-        font-weight: 600;
-      }
+
       .body {
         fill: #c0c6d0;
-        font-family: Arial, sans-serif;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
         font-size: 14px;
+        font-weight: 400;
       }
+
       .bullet {
         fill: #d0d5df;
-        font-family: Arial, sans-serif;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
         font-size: 14px;
+        font-weight: 400;
+      }
+
+      .username {
+        fill: #929ba9;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 400;
       }
     </style>
   </defs>
 
-  <ellipse cx="450" cy="220" rx="440" ry="230" fill="url(#glow)"/>
+  <ellipse cx="450" cy="210" rx="440" ry="220" fill="url(#glow)"/>
 
   <!-- ABOUT -->
   <g filter="url(#shadow)">
@@ -66,54 +72,46 @@
 
     <text x="36" y="42" class="label">ABOUT</text>
 
-    <text x="36" y="76" class="heading">
-      walledstreet
-    </text>
-
-    <text x="36" y="101" class="body">
+    <text x="36" y="76" class="body">
       I'm walledstreet, a Roblox developer working across scripting, systems and production.
     </text>
 
-    <text x="36" y="122" class="body">
+    <text x="36" y="105" class="body">
       I handle both the technical development and project management involved in taking games from initial concepts through to release.
     </text>
   </g>
 
   <!-- DEVELOPMENT -->
   <g filter="url(#shadow)">
-    <rect x="10" y="157" width="430" height="288"
+    <rect x="10" y="157" width="430" height="260"
           rx="21" fill="url(#glass)" stroke="url(#border)"/>
 
-    <text x="36" y="194" class="label">
-      WORK / 01
-    </text>
-
-    <text x="36" y="230" class="heading">
-      Development
-    </text>
+    <text x="36" y="194" class="label">DEVELOPMENT</text>
 
     <g class="bullet">
-      <text x="36" y="274">↗  Roblox development and Luau scripting</text>
-      <text x="36" y="314">↗  Gameplay systems, mechanics and UI development</text>
+      <text x="36" y="244">↗  Roblox development and Luau scripting</text>
+      <text x="36" y="284">↗  Gameplay systems, mechanics and UI development</text>
+      <text x="36" y="324">↗  Project planning, scheduling and management</text>
+      <text x="36" y="364">↗  Team coordination and project delivery</text>
     </g>
   </g>
 
-  <!-- PROJECT MANAGEMENT -->
+  <!-- CONTACT -->
   <g filter="url(#shadow)">
-    <rect x="460" y="157" width="430" height="288"
+    <rect x="460" y="157" width="430" height="260"
           rx="21" fill="url(#glass)" stroke="url(#border)"/>
 
-    <text x="486" y="194" class="label">
-      WORK / 02
-    </text>
+    <text x="486" y="194" class="label">CONTACT</text>
 
-    <text x="486" y="230" class="heading">
-      Project management
-    </text>
+    <g>
+      <text x="486" y="242" class="bullet">GitHub</text>
+      <text x="486" y="263" class="username">walledstreet ↗</text>
 
-    <g class="bullet">
-      <text x="486" y="274">↗  Project planning, scheduling and management</text>
-      <text x="486" y="314">↗  Team coordination and project delivery</text>
+      <text x="486" y="306" class="bullet">Roblox</text>
+      <text x="486" y="327" class="username">walledstreet ↗</text>
+
+      <text x="486" y="370" class="bullet">Discord</text>
+      <text x="486" y="391" class="username">walledstreet</text>
     </g>
   </g>
 
