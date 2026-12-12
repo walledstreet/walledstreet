@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn">
-<img src="hero-profile.svg?v=6" width="100%" alt="Hi, I'm walled. Roblox developer. Now playing God's Plan by Drake.">
+<img src="hero-profile.svg?v=7" width="100%" alt="Hi, I'm walled. Now playing God's Plan by Drake.">
 </a>
 
 <br><br>
