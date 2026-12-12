@@ -9,15 +9,19 @@
       text { font-family: "Segoe UI", Arial, sans-serif; }
       .label { fill: #fff; font-size: 14px; font-weight: 700; letter-spacing: .5px; }
       .name { fill: #fff; font-size: 18px; font-weight: 600; }
+      .snowflake { transform-box: fill-box; animation: snowfall 5s linear infinite; }
+      .snowflake:nth-child(even) { animation-delay: -2.5s; }
+      @keyframes snowfall { 0% { opacity: 0; transform: translateY(-9px); } 18%, 82% { opacity: .28; } 100% { opacity: 0; transform: translateY(9px); } }
+      @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; opacity: .2; } }
     </style>
   </defs>
   <rect x="1" y="1" width="278" height="82" rx="16" fill="url(#frost)" stroke="#fff" stroke-opacity=".38"/>
   <path d="M16 1.5 H264" stroke="#fff" stroke-opacity=".34" stroke-linecap="round"/>
   <g fill="#fff" aria-hidden="true">
-    <circle cx="216" cy="18" r="1.1" opacity=".24"/>
-    <circle cx="245" cy="39" r=".8" opacity=".2"/>
-    <circle cx="205" cy="69" r="1.2" opacity=".22"/>
-    <circle cx="263" cy="24" r=".8" opacity=".2"/>
+    <circle class="snowflake" cx="216" cy="18" r="1.1" opacity=".24"/>
+    <circle class="snowflake" cx="245" cy="39" r=".8" opacity=".2"/>
+    <circle class="snowflake" cx="205" cy="69" r="1.2" opacity=".22"/>
+    <circle class="snowflake" cx="263" cy="24" r=".8" opacity=".2"/>
   </g>
   <text x="18" y="34" class="label">GITHUB</text>
   <text x="18" y="62" class="name">walledstreet</text>
