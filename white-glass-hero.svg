@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Hi, I'm walled. Now playing God's Plan by Drake." xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 178" width="840" height="178" role="img" aria-label="Hi, I'm walled. Now playing God's Plan by Drake." xmlns:c2pa="http://c2pa.org/manifest">
   <style>
     :root { --fg: #f7f7f8; --soft: #d0d1d3; --pill: #ffffff12; --line: #ffffff58; }
-    text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-    .title { fill: var(--fg); font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif; font-size: 50px; font-weight: 700; letter-spacing: -1.5px; }
+    text { font-family: "Segoe UI", Arial, sans-serif; }
+    .title { fill: var(--fg); font-family: "Trebuchet MS", Arial, sans-serif; font-size: 50px; font-weight: 700; letter-spacing: -1.5px; }
     .accent { fill: url(#accent); }
     .song { fill: var(--fg); font-size: 14px; font-weight: 500; }
     .artist { fill: var(--soft); font-size: 12px; }
-    .pill { fill: var(--pill); stroke: var(--line); }
+    .pill { fill: var(--pill); stroke: var(--line); stroke-width: 1; }
     .rise { opacity: 0; animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .d1 { animation-delay: 0.1s; } .d2 { animation-delay: 0.35s; }
     @keyframes rise { from { opacity: 0; transform: translateY(12px); filter: blur(6px); } to { opacity: 1; transform: none; filter: blur(0); } }
@@ -23,30 +23,15 @@
       <stop offset="0.85" stop-color="#141414"/>
       <stop offset="1" stop-color="#050505"/>
     </radialGradient>
-    <radialGradient id="label" cx="0.4" cy="0.4" r="0.7">
-      <stop offset="0" stop-color="#e9c46a"/>
-      <stop offset="1" stop-color="#b8892f"/>
-    </radialGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0.3" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="0.48" stop-color="#fff" stop-opacity="0.25"/>
-      <stop offset="0.66" stop-color="#fff" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="hero-clip">
-      <rect x="1" y="1" width="838" height="198" rx="26"/>
-    </clipPath>
-    <filter id="diffusion" x="-30%" y="-80%" width="160%" height="260%">
-      <feGaussianBlur stdDeviation="30"/>
-    </filter>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#303134"/>
-      <stop offset=".52" stop-color="#222326"/>
-      <stop offset="1" stop-color="#2b2c2f"/>
+      <stop offset="0" stop-color="#3a3b3e"/>
+      <stop offset=".52" stop-color="#252629"/>
+      <stop offset="1" stop-color="#343538"/>
     </linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
-      <stop offset=".52" stop-color="#fff" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#d87683"/>
@@ -54,20 +39,15 @@
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="838" height="198" rx="26" fill="#0b0c0e"/>
-  <g clip-path="url(#hero-clip)" filter="url(#diffusion)">
-    <ellipse cx="760" cy="8" rx="220" ry="105" fill="#ffffff" opacity=".32"/>
-    <ellipse cx="475" cy="205" rx="270" ry="70" fill="#dfe1e4" opacity=".18"/>
-  </g>
-  <rect x="1" y="1" width="838" height="198" rx="26"
-        fill="url(#bg)" stroke="#fff" stroke-opacity=".58"/>
-  <rect x="2" y="2" width="836" height="196" rx="25" fill="url(#sheen)"/>
-  <rect x="4" y="4" width="832" height="192" rx="23" fill="none" stroke="#fff" stroke-opacity=".1"/>
-  <path d="M27 1.5 H813" stroke="#fff" stroke-opacity=".48" stroke-linecap="round"/>
+  <rect x="1" y="1" width="838" height="176" rx="18" fill="#0b0c0e"/>
+  <rect x="1" y="1" width="838" height="176" rx="18"
+        fill="url(#bg)" stroke="#fff" stroke-opacity=".3"/>
+  <rect x="3" y="3" width="834" height="172" rx="16" fill="url(#sheen)"/>
+  <path d="M20 1.5 H820" stroke="#fff" stroke-opacity=".34" stroke-linecap="round"/>
 
   <g class="rise d1">
-    <rect class="pill" x="40" y="27" width="330" height="56" rx="28"/>
-    <g transform="translate(72 55)">
+    <rect class="pill" x="32" y="22" width="310" height="52" rx="26"/>
+    <g transform="translate(62 48)">
       <defs>
         <clipPath id="cover-disc"><circle r="22"/></clipPath>
       </defs>
@@ -77,14 +57,14 @@
         <circle r="22" fill="none" stroke="#fff" stroke-opacity="0.2" stroke-width="0.7"/>
       </g>
     </g>
-    <text class="song" x="108" y="51">God's Plan</text>
-    <text class="artist" x="108" y="68">Drake</text>
-    <g transform="translate(340 46)">
+    <text class="song" x="98" y="45">God's Plan</text>
+    <text class="artist" x="98" y="62">Drake</text>
+    <g transform="translate(314 39)">
       <rect class="bar" x="0" y="0" width="3" height="18" rx="1.5"/>
       <rect class="bar b2" x="6" y="0" width="3" height="18" rx="1.5"/>
       <rect class="bar b3" x="12" y="0" width="3" height="18" rx="1.5"/>
     </g>
   </g>
 
-  <text class="title rise d2" x="40" y="143">hi, i'm <tspan class="accent">walled</tspan></text>
+  <text class="title rise d2" x="32" y="132">hi, i'm <tspan class="accent">walled</tspan></text>
 </svg>
