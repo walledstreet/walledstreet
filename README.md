@@ -5,14 +5,14 @@
 <br>
 
 <div align="center">
-<img src="profile-summary.svg?v=15" width="100%" alt="About walledstreet: Roblox developer working across scripting, game systems, production, and project management.">
+<img src="profile-summary.svg?v=16" width="100%" alt="About walledstreet: Roblox developer working across scripting, game systems, production, and project management.">
 </div>
 
 <br>
 
 <div align="center">
-<img src="language-card.svg?v=16" width="49%" alt="Languages: HTML, CSS, JavaScript, and C sharp.">
-<img src="focus-card.svg?v=16" width="49%" alt="Focus: Roblox development, gameplay systems, and project management.">
+<img src="language-card.svg?v=17" width="49%" alt="Languages: HTML, CSS, JavaScript, and C sharp.">
+<img src="focus-card.svg?v=17" width="49%" alt="Focus: Roblox development, gameplay systems, and project management.">
 </div>
 
 <br>
