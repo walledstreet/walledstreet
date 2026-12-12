@@ -28,17 +28,27 @@ I'm walledstreet, a Roblox developer working across scripting, systems and produ
 
 Open to collaborations, freelance work and development opportunities.
 
-<p>
-<a href="https://github.com/walledstreet">
-<img src="https://cdn.simpleicons.org/github/888888" width="16" alt="GitHub">
-&nbsp; GitHub
-</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://www.roblox.com/search/users?keyword=walledstreet">
-<img src="https://cdn.simpleicons.org/roblox/888888" width="16" alt="Roblox">
-&nbsp; Roblox
-</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/discord/888888" width="16" alt="Discord">
-&nbsp; Discord: <code>walledstreet</code>
-</p>
+<table>
+<tr>
+<td width="36" align="center">
+<img src="https://cdn.simpleicons.org/github/888888" width="17" alt="GitHub">
+</td>
+<td width="100">GitHub</td>
+<td><a href="https://github.com/walledstreet">walledstreet ↗</a></td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://cdn.simpleicons.org/roblox/888888" width="17" alt="Roblox">
+</td>
+<td>Roblox</td>
+<td><a href="https://www.roblox.com/search/users?keyword=walledstreet">walledstreet ↗</a></td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://cdn.simpleicons.org/discord/888888" width="17" alt="Discord">
+</td>
+<td>Discord</td>
+<td><code>walledstreet</code></td>
+</tr>
+</table>
+
