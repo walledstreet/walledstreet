@@ -5,27 +5,27 @@
       <feGaussianBlur stdDeviation="18"/>
     </filter>
     <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c23650" stop-opacity=".12"/>
-      <stop offset=".48" stop-color="#662033" stop-opacity=".035"/>
+      <stop offset="0" stop-color="#902030" stop-opacity=".12"/>
+      <stop offset=".48" stop-color="#501020" stop-opacity=".035"/>
       <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
     </linearGradient>
     <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".14"/>
       <stop offset=".4" stop-color="#fff" stop-opacity=".01"/>
-      <stop offset="1" stop-color="#f0a4af" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#d87683" stop-opacity=".045"/>
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #f3c1c9; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; }
+      .label { fill: #e2a0a9; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; }
       .name { fill: #fff; font-size: 16px; font-weight: 500; }
     </style>
   </defs>
   <rect x="1" y="1" width="418" height="58" rx="17" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="75" cy="4" rx="95" ry="48" fill="#c23650" opacity=".12"/>
-    <ellipse cx="365" cy="60" rx="88" ry="46" fill="#8d243e" opacity=".05"/>
+    <ellipse cx="75" cy="4" rx="95" ry="48" fill="#902030" opacity=".12"/>
+    <ellipse cx="365" cy="60" rx="88" ry="46" fill="#70182c" opacity=".05"/>
   </g>
-  <rect x="1" y="1" width="418" height="58" rx="19" fill="url(#frost)" stroke="#f4c1c9" stroke-opacity=".34"/>
+  <rect x="1" y="1" width="418" height="58" rx="19" fill="url(#frost)" stroke="#c46473" stroke-opacity=".34"/>
   <rect x="3" y="3" width="414" height="54" rx="17" fill="url(#reflection)"/>
   <rect x="4" y="4" width="412" height="52" rx="16" fill="none" stroke="#fff" stroke-opacity=".16"/>
   <path d="M19 1.5 H401" stroke="#fff" stroke-opacity=".72" stroke-linecap="round"/>

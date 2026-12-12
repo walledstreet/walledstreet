@@ -5,28 +5,28 @@
       <feGaussianBlur stdDeviation="22"/>
     </filter>
     <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c23650" stop-opacity=".12"/>
-      <stop offset=".48" stop-color="#662033" stop-opacity=".035"/>
+      <stop offset="0" stop-color="#902030" stop-opacity=".12"/>
+      <stop offset=".48" stop-color="#501020" stop-opacity=".035"/>
       <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
     </linearGradient>
     <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".14"/>
       <stop offset=".4" stop-color="#fff" stop-opacity=".01"/>
-      <stop offset="1" stop-color="#f0a4af" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#d87683" stop-opacity=".045"/>
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
-      .label { fill: #f3c1c9; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; }
+      .label { fill: #e2a0a9; font-size: 13px; font-weight: 600; letter-spacing: 1.8px; }
       .body { fill: #fff; font-size: 18px; }
       .detail { fill: #e0e0e0; font-size: 12px; letter-spacing: .5px; }
     </style>
   </defs>
   <rect x="1" y="1" width="418" height="238" rx="22" fill="#0a0a0a" fill-opacity=".28"/>
   <g clip-path="url(#card-clip)" filter="url(#diffusion)">
-    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#c23650" opacity=".16"/>
-    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#8d243e" opacity=".07"/>
+    <ellipse cx="65" cy="7" rx="115" ry="72" fill="#902030" opacity=".16"/>
+    <ellipse cx="350" cy="185" rx="105" ry="82" fill="#70182c" opacity=".07"/>
   </g>
-  <rect x="1" y="1" width="418" height="238" rx="24" fill="url(#frost)" stroke="#f4c1c9" stroke-opacity=".34"/>
+  <rect x="1" y="1" width="418" height="238" rx="24" fill="url(#frost)" stroke="#c46473" stroke-opacity=".34"/>
   <rect x="3" y="3" width="414" height="234" rx="22" fill="url(#reflection)"/>
   <rect x="4" y="4" width="412" height="232" rx="21" fill="none" stroke="#fff" stroke-opacity=".16"/>
   <path d="M23 1.5 H397" stroke="#fff" stroke-opacity=".72" stroke-linecap="round"/>
