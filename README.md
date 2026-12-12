@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="assets/header.svg" alt="hello, i'm walled. now playing: god's plan by drake" width="100%"></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="header.svg" alt="hello, i'm walled. now playing: god's plan by drake" width="100%"></a>
 
 [about](#about) &nbsp;·&nbsp; [work](#work) &nbsp;·&nbsp; [contact](#contact)
 
