@@ -7,13 +7,13 @@
 
 <div align="left">
 
-## About
+## about
 
 I'm walledstreet, a Roblox developer focused on scripting, building systems and overseeing game development from initial concepts through to release. I work across development, planning and project management to bring ideas into fully realised games.
 
 <br>
 
-## Work
+## work
 
 - Roblox development and Luau scripting
 - Building gameplay systems and UI
@@ -22,7 +22,7 @@ I'm walledstreet, a Roblox developer focused on scripting, building systems and 
 
 <br>
 
-## Contact
+## contact
 
 For collaborations, freelance work or questions, find me here.
 
