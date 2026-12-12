@@ -11,7 +11,8 @@
 <br>
 
 <div align="center">
-<img src="skills-grid.svg?v=14" width="100%" alt="Roblox development, Luau scripting, gameplay systems, production planning, project management, and release delivery.">
+<img src="language-card.svg?v=15" width="49%" alt="Languages: HTML, Luau, JavaScript, and C sharp.">
+<img src="focus-card.svg?v=15" width="49%" alt="Focus: Roblox development, gameplay systems, and project management.">
 </div>
 
 <br>
