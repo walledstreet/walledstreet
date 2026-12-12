@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="glasscards.svg" width="100%" alt="About and work">
+<img src="cards.svg" width="100%" alt="About and work">
 
 </div>
 
