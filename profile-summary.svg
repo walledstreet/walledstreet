@@ -9,17 +9,18 @@
       text { font-family: "Segoe UI", Arial, sans-serif; }
       .label { fill: #e4e6e9; font-size: 18px; font-weight: 700; letter-spacing: .5px; }
       .body { fill: #fff; font-size: 16px; }
-      .snowflake { transform-box: fill-box; animation: snowfall 16s linear infinite, snowfade 16s ease-in-out infinite; }
+      .snow { transform-box: fill-box; animation: snowfall 16s linear infinite, snowfade 16s ease-in-out infinite; animation-delay: -6s; }
+      .snow:nth-child(even) { animation-delay: -8s; }
 
       @keyframes snowfall { from { transform: translateY(-132px); } to { transform: translateY(132px); } }
-      @keyframes snowfade { 0%, 18% { opacity: 0; } 28%, 68% { opacity: .95; } 82%, 100% { opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { .snowflake { animation: none; } }
+      @keyframes snowfade { 0%, 18% { opacity: 0; } 28%, 68% { opacity: .8; } 82%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .snow { animation: none; } }
     </style>
   </defs>
   <rect x="1" y="1" width="838" height="130" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".3"/>
   <path d="M20 1.5 H820" stroke="#fff" stroke-opacity=".34" stroke-linecap="round"/>
   <g fill="#fff" aria-hidden="true">
-    <g class="snowflake" opacity=".95" style="animation-delay:-7s;"><g transform="translate(690 52)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M0-20V20M-17.32-10L17.32 10M-17.32 10L17.32-10"/><path d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(60)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(60)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(120)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(120)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(180)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(180)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(240)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(240)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(300)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(300)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><circle cx="0" cy="0" r="1.5" fill="#fff" stroke="none"/></g></g><g class="snowflake" opacity=".95" style="animation-delay:-8.8s;"><g transform="translate(800 83)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M0-20V20M-17.32-10L17.32 10M-17.32 10L17.32-10"/><path d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(60)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(60)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(120)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(120)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(180)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(180)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(240)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(240)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><path transform="rotate(300)" d="M0-8.5L-5.3-13.8M0-8.5L5.3-13.8"/><path transform="rotate(300)" d="M0-2.8L-4.1-6.9M0-2.8L4.1-6.9"/><circle cx="0" cy="0" r="1.5" fill="#fff" stroke="none"/></g></g>
+    <circle class="snow" cx="650" cy="24" r="1.6" opacity=".7"/><circle class="snow" cx="704" cy="58" r="1.2" opacity=".7"/><circle class="snow" cx="755" cy="104" r="1.7" opacity=".7"/><circle class="snow" cx="804" cy="42" r="1.4" opacity=".7"/><circle class="snow" cx="730" cy="78" r="1.3" opacity=".7"/><circle class="snow" cx="825" cy="112" r="1.8" opacity=".7"/>
 
   </g>
   <text x="24" y="34" class="label">ABOUT</text>
