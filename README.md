@@ -11,13 +11,6 @@
 <br>
 
 <div align="center">
-<img src="language-card.svg?v=18" width="49%" alt="Languages: HTML, CSS, JavaScript, and C sharp.">
-<img src="focus-card.svg?v=18" width="49%" alt="Focus: Roblox development, gameplay systems, and project management.">
-</div>
-
-<br>
-
-<div align="center">
 <h3>Contact</h3>
 <a href="https://github.com/walledstreet"><img src="github-glass.svg?v=15" width="32%" alt="GitHub: walledstreet"></a>
 <a href="https://www.roblox.com/search/users?keyword=walledstreet"><img src="roblox-glass.svg?v=15" width="32%" alt="Roblox: walledstreet"></a>
