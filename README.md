@@ -30,7 +30,7 @@ For collaborations, freelance work or questions, find me here.
 | | |
 |---|---|
 | <img src="https://cdn.simpleicons.org/github/888888" width="16" height="16" alt=""> &nbsp;github | [walledstreet ↗](https://github.com/walledstreet) |
-| <img src="https://cdn.simpleicons.org/roblox/888888" width="16" height="16" alt=""> &nbsp;roblox | [walledstreet ↗](https://www.roblox.com/search/users?keyword=walledstreet) |
+| <img src="https://cdn.simpleicons.org/roblox/888888" width="16" height="16" alt=""> &nbsp;roblox | [walledstreet ↗](https://www.roblox.com/users/1010686165/profile) |
 | <img src="https://cdn.simpleicons.org/discord/888888" width="16" height="16" alt=""> &nbsp;discord | `walledstreet` |
 
 <br>
