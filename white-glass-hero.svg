@@ -3,7 +3,7 @@
     :root { --fg: #f7f7f8; --soft: #d0d1d3; --pill: #ffffff12; --line: #ffffff58; }
     text { font-family: "Segoe UI", Arial, sans-serif; }
     .title { fill: var(--fg); font-family: "Trebuchet MS", Arial, sans-serif; font-size: 50px; font-weight: 700; letter-spacing: -1.5px; }
-    .accent { fill: #902030; }
+    .accent { fill: #891B2C; }
     .song { fill: var(--fg); font-size: 14px; font-weight: 500; }
     .artist { fill: var(--soft); font-size: 12px; }
     .pill { fill: var(--pill); stroke: var(--line); stroke-width: 1; }
