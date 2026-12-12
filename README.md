@@ -18,6 +18,6 @@
 
 <div align="center">
 <a href="https://github.com/walledstreet"><img src="github-snow.svg" width="32%" alt="GitHub: walledstreet"></a>
-<a href="https://www.roblox.com/search/users?keyword=walledstreet"><img src="roblox-snow.svg" width="32%" alt="Roblox: walledstreet"></a>
+<a href="https://www.roblox.com/users/1010686165/profile"><img src="roblox-snow.svg" width="32%" alt="Roblox: walledstreet"></a>
 <img src="discord-snow.svg" width="32%" alt="Discord: walledstreet">
 </div>
