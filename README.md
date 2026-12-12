@@ -11,8 +11,13 @@
 <br>
 
 <div align="center">
-<img src="contact-heading.svg?v=1" width="50%" alt="Contact">
-<a href="https://github.com/walledstreet"><img src="github-glass.svg?v=16" width="32%" alt="GitHub: walledstreet"></a>
-<a href="https://www.roblox.com/search/users?keyword=walledstreet"><img src="roblox-glass.svg?v=16" width="32%" alt="Roblox: walledstreet"></a>
-<img src="discord-glass.svg?v=16" width="32%" alt="Discord: walledstreet">
+<img src="contact-heading.svg?v=2" width="50%" alt="Contact">
+</div>
+
+<br>
+
+<div align="center">
+<a href="https://github.com/walledstreet"><img src="github-glass.svg?v=17" width="32%" alt="GitHub: walledstreet"></a>
+<a href="https://www.roblox.com/search/users?keyword=walledstreet"><img src="roblox-glass.svg?v=17" width="32%" alt="Roblox: walledstreet"></a>
+<img src="discord-glass.svg?v=17" width="32%" alt="Discord: walledstreet">
 </div>
