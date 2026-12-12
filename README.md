@@ -2,8 +2,6 @@
 
 <a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="header.svg" alt="hello, i'm walled. now playing: god's plan by drake" width="100%"></a>
 
-<br>
-
 ## about
 
 I'm walledstreet, a Roblox developer focused on scripting, building systems and managing game development from start to release.
