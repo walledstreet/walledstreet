@@ -1,23 +1,23 @@
 <div align="center">
-<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="white-glass-hero.svg?v=33" width="100%" alt="hi, i'm walled. game developer. Now playing God's Plan by Drake."></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="white-glass-hero.svg?v=34" width="100%" alt="hi, i'm walled. game developer. Now playing God's Plan by Drake."></a>
 </div>
 
 <br>
 
 <div align="center">
-<img src="projects-heading.svg" width="50%" alt="Projects">
+<picture><img src="projects-heading.svg" width="50%" alt="Projects"></picture>
 </div>
 
 <br>
 
 <div align="center">
-<img src="project-erc.svg" width="100%" alt="Emergency Response Cambridge: a realistic police simulator for Roblox, set in Cambridge. In development.">
+<picture><img src="project-erc.svg" width="100%" alt="Emergency Response Cambridge: a realistic police simulator for Roblox, set in Cambridge. In development."></picture>
 </div>
 
 <br>
 
 <div align="center">
-<img src="contact-heading.svg?v=3" width="50%" alt="Contact">
+<picture><img src="contact-heading.svg?v=3" width="50%" alt="Contact"></picture>
 </div>
 
 <br>
