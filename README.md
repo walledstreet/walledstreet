@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="white-glass-hero.svg?v=32" width="100%" alt="hi, i'm walled. Now playing God's Plan by Drake."></a>
+<a href="https://open.spotify.com/track/6DCZcSspjsKoFjzjrWoCdn"><img src="white-glass-hero.svg?v=33" width="100%" alt="hi, i'm walled. game developer. Now playing God's Plan by Drake."></a>
 </div>
 
 <br>
