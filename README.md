@@ -5,7 +5,13 @@
 <br>
 
 <div align="center">
-<picture><img src="profile-summary.svg?v=30" width="100%" alt="About walledstreet: Roblox developer working across scripting, game systems, production, and project management."></picture>
+<img src="projects-heading.svg" width="50%" alt="Projects">
+</div>
+
+<br>
+
+<div align="center">
+<img src="project-erc.svg" width="100%" alt="Emergency Response Cambridge: a realistic police simulator for Roblox, set in Cambridge. In development.">
 </div>
 
 <br>
