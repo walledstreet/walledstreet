@@ -6,7 +6,7 @@
       <stop offset="1" stop-color="#13171d"/>
     </linearGradient>
     <style>
-      text { font-family: "Segoe UI", Arial, sans-serif; }
+      text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
       .label { fill: #8b949e; font-size: 14px; font-weight: 700; letter-spacing: .5px; }
       .name { fill: #e6edf3; font-size: 18px; font-weight: 600; }
       .snow { transform-box: fill-box; animation: snowfall 14s linear infinite, snowfade 14s ease-in-out infinite; animation-delay: -5.5s; }

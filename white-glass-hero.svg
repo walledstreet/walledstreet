@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 198" width="840" height="198" role="img" aria-label="Hi, I'm walled. Game developer. Now playing God's Plan by Drake." xmlns:c2pa="http://c2pa.org/manifest">
   <style>
     :root { --fg: #f7f7f8; --soft: #d0d1d3; --pill: #ffffff12; --line: #ffffff58; }
-    text { font-family: "Segoe UI", Arial, sans-serif; }
-    .title { fill: var(--fg); font-family: "Trebuchet MS", Arial, sans-serif; font-size: 50px; font-weight: 700; letter-spacing: -1.5px; }
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .title { fill: var(--fg); font-size: 50px; font-weight: 700; letter-spacing: -1px; }
     .accent { fill: #9B3543; }
-    .song { fill: var(--fg); font-size: 14px; font-weight: 500; }
+    .song { fill: var(--fg); font-size: 14px; font-weight: 600; }
     .sub { fill: #8b949e; font-size: 17px; }
     .artist { fill: var(--soft); font-size: 12px; }
     .pill { fill: var(--pill); stroke: var(--line); stroke-width: 1; }
